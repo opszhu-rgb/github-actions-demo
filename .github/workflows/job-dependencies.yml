@@ -35,8 +35,8 @@ jobs:
           name: dist-files
           path: dist
       - name: Deploy project
-          run: |
-            echo "Deploying project..."
-            ls -R dist
-            echo "Deployment successful!"
+        run: |
+          echo "Deploying project..."
+          ls -R dist
+          echo "Deployment successful!"
 
